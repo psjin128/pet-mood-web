@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://psjin128.github.io/pet-mood-web/sitemap.xml
